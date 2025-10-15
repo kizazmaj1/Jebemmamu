@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Copy of AI Content Crew Dashboard",
+  "description": "A web interface to manage and visualize a crew of autonomous AI agents for content creation, based on a hybrid local-first architecture with CrewAI and Ollama.",
+  "requestFramePermissions": []
+}
